@@ -1,7 +1,7 @@
 {
   "name": "sport-wrapped",
   "displayName": "Sport Wrapped",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Turns a year of Strava training into a tap-through story artifact: full-screen slides, one big number each, your own photos behind them.",
   "author": {
     "name": "Ignacio Planella"

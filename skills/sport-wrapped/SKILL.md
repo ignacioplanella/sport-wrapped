@@ -11,9 +11,20 @@ Turn a year of training into a tap-through story: full-screen slides, one big nu
 
 Default range is the current calendar year (1 Jan → today). If they name another start — "desde que empecé con el club", "since my first marathon block" — use it, and state the range on the opening slide. Write in the language they used and the units on their Strava profile.
 
+## 0. Check the prerequisites first
+
+Before anything else, confirm the Strava tools (`mcp__Strava__*`) are present in the session. If they aren't, stop and say what's missing, in one short message:
+
+- the **Strava connector**, added in Claude and authorized with their own account
+- an **active Strava subscription**, which Strava's API requires
+
+Then stop there. Don't build a wrapped out of numbers they type from memory, don't offer to estimate the year, and don't start designing the page while they go and connect it. A wrapped built on invented numbers is worse than no wrapped.
+
+If the tools are present but a call fails on eligibility, that's the subscription and not the connection. Say so plainly instead of retrying.
+
 ## 1. Get the data before designing anything
 
-Pull from the Strava connector (`mcp__Strava__*`): `search_activities` / `list_activities` across the range, paging back until you reach the start date. If Strava isn't connected, say so and offer the alternatives (connect it, or they export their history) — don't build from numbers recited from memory.
+Pull from the Strava connector: `search_activities` / `list_activities` across the range, paging back until you reach the start date.
 
 Write every activity to a local file — `data.py` or `data.json`, one row per activity: date, sport, distance, moving time, elevation. Then aggregate with a script. Never total anything by reading tool output, and never estimate a figure in prose: every number on a slide comes from the script.
 
