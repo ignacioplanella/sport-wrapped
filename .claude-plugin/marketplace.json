@@ -1,0 +1,12 @@
+{
+  "name": "planella-plugins",
+  "owner": {
+    "name": "Ignacio Planella"
+  },
+  "plugins": [
+    {
+      "name": "sport-wrapped",
+      "source": "./"
+    }
+  ]
+}

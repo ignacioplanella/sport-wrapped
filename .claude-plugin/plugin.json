@@ -1,0 +1,21 @@
+{
+  "name": "sport-wrapped",
+  "displayName": "Sport Wrapped",
+  "version": "0.1.0",
+  "description": "Turns a year of Strava training into a tap-through story artifact: full-screen slides, one big number each, your own photos behind them.",
+  "author": {
+    "name": "Ignacio Planella"
+  },
+  "homepage": "https://github.com/ignacioplanella/sport-wrapped",
+  "repository": "https://github.com/ignacioplanella/sport-wrapped",
+  "license": "MIT",
+  "keywords": [
+    "strava",
+    "running",
+    "cycling",
+    "swimming",
+    "triathlon",
+    "year-in-review",
+    "wrapped"
+  ]
+}
